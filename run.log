@@ -1,0 +1,17 @@
+2026-06-08 22:20:06,986 | INFO | ===== JOB STARTED =====
+2026-06-08 22:20:07,000 | INFO | Config validated | seed=42 | window=5 | version=v1
+2026-06-08 22:20:07,002 | ERROR | Input file not found: data.csv
+Traceback (most recent call last):
+  File "D:\mlops-task\run.py", line 122, in main
+    df = load_dataset(args.input)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\mlops-task\run.py", line 56, in load_dataset
+    raise FileNotFoundError(f"Input file not found: {csv_path}")
+FileNotFoundError: Input file not found: data.csv
+2026-06-08 22:21:19,086 | INFO | ===== JOB STARTED =====
+2026-06-08 22:21:19,088 | INFO | Config validated | seed=42 | window=5 | version=v1
+2026-06-08 22:21:19,211 | INFO | Rows loaded: 10000
+2026-06-08 22:21:19,211 | INFO | Computing rolling mean
+2026-06-08 22:21:19,215 | INFO | Generating trading signals
+2026-06-08 22:21:19,218 | INFO | Metrics summary: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 130, 'seed': 42, 'status': 'success'}
+2026-06-08 22:21:19,218 | INFO | ===== JOB SUCCESS =====
